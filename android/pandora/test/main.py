@@ -24,6 +24,8 @@ import hfpclient_test
 import sdp_test
 import pairing.smp_test as smp_test
 
+import utils.transport
+import utils.session
 _TEST_CLASSES_LIST = [
     avatar.cases.host_test.HostTest,
     avatar.cases.le_host_test.LeHostTest,
