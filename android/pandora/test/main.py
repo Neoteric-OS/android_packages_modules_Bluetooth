@@ -32,6 +32,8 @@ from pairing import _test_class_list as _pairing_test_class_list
 from pandora.host_pb2 import PrimaryPhy, PRIMARY_1M, PRIMARY_CODED
 
 
+import utils.transport
+import utils.session
 class LeHostTestFiltered(avatar.cases.le_host_test.LeHostTest):
     """
     LeHostTestFiltered inherits from LeHostTest to skip currently broken and unfeasible to fix tests.

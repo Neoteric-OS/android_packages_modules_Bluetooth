@@ -9,10 +9,11 @@ cscope.files
 *.sw?
 compile_commands.json
 .cache/
-.vscode/
 *.profraw
 *.iml
 **/.idea
 **/__pycache__/
 *.py[cod]
 **/._*
+config.bat
+node_modules
